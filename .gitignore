@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Databases
+*.db
+*.sqlite3
+
+# Environment secrets
+.env
+.env.*
+env.sh
+/tmp/env.sh
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output assets we might generate dynamically
+frontend/assets/*.png
+*.png
